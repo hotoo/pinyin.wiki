@@ -2,6 +2,9 @@
 ## 分词
 
 * [结巴(Jieba)分词](https://github.com/yanyiwu/nodejieba)
+  * https://github.com/yanyiwu/cppjieba
+* [盘古分词](http://pangusegment.codeplex.com/)
+* [庖丁解牛](https://code.google.com/p/paoding/)
 * [我爱自然语言处理](http://www.52nlp.cn/)
   * [中文分词 - 我爱自然语言处理](http://www.52nlp.cn/)
 * [fxsjy/jieba](https://github.com/fxsjy/jieba)
