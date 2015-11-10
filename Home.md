@@ -1,4 +1,7 @@
 
+* http://www.pinyin.info/rules/index.html
+* https://zh.wikipedia.org/wiki/%E6%B1%89%E8%AF%AD%E6%8B%BC%E9%9F%B3
+
 ## 分词
 
 * [结巴(Jieba)分词](https://github.com/yanyiwu/nodejieba)
