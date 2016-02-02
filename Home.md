@@ -1,6 +1,9 @@
 
 * http://www.pinyin.info/rules/index.html
 * https://zh.wikipedia.org/wiki/%E6%B1%89%E8%AF%AD%E6%8B%BC%E9%9F%B3
+* https://github.com/overtrue/pinyin
+  * http://overtrue.me/pinyin/
+* http://cc-cedict.org/wiki/
 
 ## 分词
 
