@@ -64,3 +64,4 @@ MMSEG4J基于Java的开源中文分词组件，提供lucene和solr 接口　　1
   ([pinyin.rar](http://cid-80b2ed83de3c7c17.skydrive.live.com/self.aspx/Code/pinyin.rar))
 * [Javascript Input Method Editors](http://jsime.sourceforge.net/) ([中文](http://leen.name/ime/pinyin.html), [En](http://leen.name/ime/english.html))
 * [现在汉语的词汇数量及分布](http://blog.cathayan.org/item/1593)
+- 乡音苑 http://phonemica.net/
